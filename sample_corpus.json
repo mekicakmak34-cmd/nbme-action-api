@@ -1,0 +1,192 @@
+[
+  {
+    "source_id": "nbme-ugi-001",
+    "title": "Upper GI bleed with suspected varices",
+    "task_type": "next_best_step",
+    "concepts": ["upper GI bleed", "variceal bleed", "cirrhosis"],
+    "keywords": ["hematemesis", "portal hypertension", "octreotide", "endoscopy"],
+    "pattern_summary": "In suspected variceal hemorrhage, stabilize first and move to urgent endoscopy after vasoactive and prophylactic antibiotic therapy.",
+    "same_rule": "If variceal source is likely, start octreotide + ceftriaxone and get urgent EGD once stabilized.",
+    "pivot_details": ["Hemodynamic instability requires immediate resuscitation before procedures", "Variceal suspicion changes early medication choices before EGD"],
+    "common_traps": ["Choosing colonoscopy", "Delaying resuscitation", "Skipping prophylactic antibiotics"],
+    "same_answer_contexts": ["Cirrhotic patient with hematemesis and stigmata of liver disease"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Massive upper GI bleed with shock not responsive to fluids",
+        "different_answer": "Airway protection and aggressive transfusion protocol first",
+        "why": "Immediate ABC stabilization takes priority over diagnostic procedure timing"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-app-002",
+    "title": "Appendicitis imaging selection",
+    "task_type": "next_best_step",
+    "concepts": ["appendicitis", "imaging", "pregnancy"],
+    "keywords": ["RLQ pain", "fever", "ultrasound", "CT abdomen"],
+    "pattern_summary": "Imaging choice in appendicitis pivots on patient population, especially pregnancy and pediatric status.",
+    "same_rule": "Use ultrasound first in pregnancy/children; CT is common first test in nonpregnant adults with uncertain diagnosis.",
+    "pivot_details": ["Pregnancy status changes radiation tolerance", "Classic peritonitis may go directly to surgery"],
+    "common_traps": ["Defaulting to CT in pregnancy", "Ignoring clinical signs of perforation"],
+    "same_answer_contexts": ["Pregnant patient with RLQ pain and leukocytosis"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Diffuse peritonitis with guarding and rebound",
+        "different_answer": "Immediate surgical evaluation",
+        "why": "Strong peritoneal signs can bypass imaging"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-ectopic-003",
+    "title": "Ectopic pregnancy stability pivot",
+    "task_type": "next_best_step",
+    "concepts": ["ectopic pregnancy", "beta-hCG", "hemodynamic stability"],
+    "keywords": ["amenorrhea", "adnexal mass", "free fluid", "methotrexate"],
+    "pattern_summary": "Management depends on rupture risk and stability: unstable suggests ruptured ectopic requiring urgent surgery.",
+    "same_rule": "Unstable or ruptured ectopic -> immediate surgery; stable selected cases -> methotrexate.",
+    "pivot_details": ["Hypotension/syncope implies emergent operative pathway", "Reliable follow-up is required for methotrexate strategy"],
+    "common_traps": ["Giving methotrexate to unstable patient", "Waiting for serial labs in suspected rupture"],
+    "same_answer_contexts": ["Positive pregnancy test, pelvic pain, and unstable vitals"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Stable patient with early intrauterine pregnancy visualized",
+        "different_answer": "Observe/manage as threatened abortion based on findings",
+        "why": "Confirmed intrauterine pregnancy changes ectopic probability"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-pe-004",
+    "title": "Pulmonary embolism and hemodynamic status",
+    "task_type": "next_best_step",
+    "concepts": ["pulmonary embolism", "hemodynamic stability", "thrombolysis"],
+    "keywords": ["dyspnea", "tachycardia", "hypotension", "CTPA"],
+    "pattern_summary": "PE decisions pivot on stability: unstable patients need immediate reperfusion consideration; stable patients undergo diagnostic confirmation.",
+    "same_rule": "Unstable high-suspicion PE may need empiric reperfusion pathway; stable patients usually get CTPA and anticoagulation planning.",
+    "pivot_details": ["Shock changes urgency from diagnosis to life-saving intervention", "Bleeding contraindications affect thrombolytic choice"],
+    "common_traps": ["Delaying treatment in crashing patient", "Using D-dimer in very high-risk unstable case"],
+    "same_answer_contexts": ["Post-op patient with sudden dyspnea and hypotension"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Stable low-risk chest pain with low pretest probability",
+        "different_answer": "Use rule-out strategy (e.g., D-dimer-first)",
+        "why": "Low-risk framework differs from unstable PE pathway"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-aorta-005",
+    "title": "Aortic dissection imaging choice",
+    "task_type": "next_best_step",
+    "concepts": ["aortic dissection", "chest pain", "imaging"],
+    "keywords": ["tearing pain", "pulse deficit", "CTA", "TEE"],
+    "pattern_summary": "Imaging test depends on stability and access: CTA is common in stable patients, bedside TEE can help unstable patients.",
+    "same_rule": "Stable suspected dissection -> CTA; unstable or cannot leave bedside -> TEE.",
+    "pivot_details": ["Blood pressure control starts early", "Imaging route depends on transport safety"],
+    "common_traps": ["Ordering stress test", "Transporting unstable patient for delayed imaging"],
+    "same_answer_contexts": ["Sudden tearing chest pain radiating to back with unequal pulses"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "ST-elevation MI pattern with focal coronary findings",
+        "different_answer": "Immediate MI reperfusion protocol",
+        "why": "True coronary occlusion pathway differs from dissection-first strategy"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-mening-006",
+    "title": "Meningitis CT-before-LP pivots",
+    "task_type": "next_best_step",
+    "concepts": ["meningitis", "lumbar puncture", "intracranial pressure risk"],
+    "keywords": ["fever", "neck stiffness", "focal deficits", "papilledema"],
+    "pattern_summary": "Give empiric antibiotics promptly; CT before LP only when red flags for mass effect/herniation risk exist.",
+    "same_rule": "Do not delay empiric antimicrobials; obtain CT before LP if focal deficits, papilledema, severe immunocompromise, or altered consciousness.",
+    "pivot_details": ["Antibiotic timing precedes confirmatory LP in high suspicion", "Neurologic red flags determine CT-first approach"],
+    "common_traps": ["Waiting for CT before antibiotics", "LP first despite focal neurologic deficits"],
+    "same_answer_contexts": ["Fever, headache, nuchal rigidity with altered mental status"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Stable patient without focal signs",
+        "different_answer": "LP promptly after blood cultures and empiric therapy",
+        "why": "No mass effect red flags means CT may not be required first"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-torsion-007",
+    "title": "Testicular torsion urgent management",
+    "task_type": "next_best_step",
+    "concepts": ["testicular torsion", "acute scrotum", "time-sensitive ischemia"],
+    "keywords": ["sudden scrotal pain", "high-riding testis", "absent cremasteric reflex"],
+    "pattern_summary": "Classic torsion signs demand immediate urologic surgery; do not delay for ultrasound when presentation is highly suggestive.",
+    "same_rule": "High clinical suspicion torsion -> immediate surgical exploration; ultrasound for equivocal cases only.",
+    "pivot_details": ["Time to detorsion predicts salvage", "Equivocal exam can justify Doppler support"],
+    "common_traps": ["Ordering ultrasound despite classic torsion findings", "Treating as epididymitis first"],
+    "same_answer_contexts": ["Teen with sudden severe unilateral testicular pain and nausea"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Gradual onset pain with urinary symptoms and preserved reflex",
+        "different_answer": "Treat epididymitis based on likely organism",
+        "why": "Clinical picture suggests inflammatory rather than ischemic process"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-thyroid-008",
+    "title": "Thyroid nodule initial workup",
+    "task_type": "next_best_step",
+    "concepts": ["thyroid nodule", "TSH", "FNA"],
+    "keywords": ["neck mass", "cold nodule", "hot nodule", "ultrasound pattern"],
+    "pattern_summary": "Initial nodule algorithm starts with TSH; low TSH suggests radionuclide scan before deciding FNA.",
+    "same_rule": "Order TSH first in most thyroid nodules; then use ultrasound/radionuclide logic to decide FNA.",
+    "pivot_details": ["Hyperfunctioning nodules are rarely malignant", "Suspicious ultrasound features drive biopsy decisions"],
+    "common_traps": ["Immediate FNA before TSH", "Ignoring ultrasound risk features"],
+    "same_answer_contexts": ["Incidental thyroid nodule found on imaging"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Large compressive goiter with airway symptoms",
+        "different_answer": "Urgent airway-focused surgical evaluation",
+        "why": "Compressive symptoms can supersede standard outpatient algorithm"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-chole-009",
+    "title": "Acute cholecystitis next step",
+    "task_type": "next_best_step",
+    "concepts": ["acute cholecystitis", "RUQ pain", "ultrasound"],
+    "keywords": ["Murphy sign", "gallstones", "fever", "HIDA"],
+    "pattern_summary": "RUQ ultrasound is first-line in suspected acute cholecystitis; HIDA is useful when ultrasound is nondiagnostic.",
+    "same_rule": "Start with RUQ ultrasound and supportive care/antibiotics; consider early cholecystectomy in appropriate patients.",
+    "pivot_details": ["Persistent obstruction signs increase urgency", "HIDA helps when ultrasound remains uncertain"],
+    "common_traps": ["Ordering CT first without clear indication", "Missing ascending cholangitis warning signs"],
+    "same_answer_contexts": ["Postprandial RUQ pain, fever, positive Murphy sign"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Jaundice + fever + hypotension",
+        "different_answer": "Urgent biliary decompression for cholangitis",
+        "why": "Systemic sepsis pattern changes from cholecystitis pathway"
+      }
+    ]
+  },
+  {
+    "source_id": "nbme-stroke-010",
+    "title": "Acute ischemic stroke immediate pathway",
+    "task_type": "next_best_step",
+    "concepts": ["acute ischemic stroke", "thrombolysis window", "noncontrast head CT"],
+    "keywords": ["focal deficit", "last known well", "alteplase", "large vessel occlusion"],
+    "pattern_summary": "Immediate noncontrast head CT distinguishes hemorrhage from ischemia before reperfusion decisions.",
+    "same_rule": "For sudden focal neurologic deficit, rapid noncontrast CT first, then evaluate reperfusion eligibility by timing and contraindications.",
+    "pivot_details": ["Last-known-well time directs thrombolytic eligibility", "Large vessel occlusion may require thrombectomy pathway"],
+    "common_traps": ["Ordering MRI first in unstable workflow", "Delaying CT for extensive labs"],
+    "same_answer_contexts": ["New unilateral weakness with speech difficulty within hours"],
+    "close_cousins_different_answer": [
+      {
+        "scenario": "Seizure with postictal deficits (Todd paralysis)",
+        "different_answer": "Seizure-focused management after exclusion of acute stroke",
+        "why": "Transient postictal deficits can mimic stroke but require different treatment"
+      }
+    ]
+  }
+]

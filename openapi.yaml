@@ -1,0 +1,142 @@
+openapi: 3.1.0
+info:
+  title: NBME Pattern Retrieval API
+  version: 1.0.0
+  description: API for analyzing NBME-style Step 2 CK questions with local retrieval.
+servers:
+  - url: https://REPLACE-WITH-MY-RENDER-URL
+paths:
+  /health:
+    get:
+      summary: Health check
+      operationId: healthCheck
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                required: [status]
+  /analyze-nbme-patterns:
+    post:
+      summary: Analyze NBME pattern
+      operationId: analyzeNbmePatterns
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AnalyzeRequest'
+      responses:
+        '200':
+          description: Structured retrieval/comparison response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AnalyzeResponse'
+components:
+  schemas:
+    AnalyzeRequest:
+      type: object
+      properties:
+        question_text:
+          type: string
+        answer_choices:
+          type: array
+          items:
+            type: string
+          default: []
+        user_explanation:
+          type: string
+          nullable: true
+        top_k:
+          type: integer
+          minimum: 1
+          maximum: 10
+          default: 5
+        include_pivots:
+          type: boolean
+          default: true
+        include_same_rule_examples:
+          type: boolean
+          default: true
+      required:
+        - question_text
+    RetrievedPattern:
+      type: object
+      properties:
+        source_id:
+          type: string
+        similarity:
+          type: number
+        pattern_summary:
+          type: string
+        same_rule:
+          type: string
+        pivot_details:
+          type: array
+          items:
+            type: string
+        common_traps:
+          type: array
+          items:
+            type: string
+      required:
+        - source_id
+        - similarity
+        - pattern_summary
+        - same_rule
+        - pivot_details
+        - common_traps
+    CloseCousin:
+      type: object
+      properties:
+        scenario:
+          type: string
+        different_answer:
+          type: string
+        why:
+          type: string
+      required:
+        - scenario
+        - different_answer
+        - why
+    AnalyzeResponse:
+      type: object
+      properties:
+        task_type:
+          type: string
+          example: next_best_step
+        primary_concepts:
+          type: array
+          items:
+            type: string
+        retrieved_patterns:
+          type: array
+          items:
+            $ref: '#/components/schemas/RetrievedPattern'
+        same_answer_contexts:
+          type: array
+          items:
+            type: string
+        close_cousins_different_answer:
+          type: array
+          items:
+            $ref: '#/components/schemas/CloseCousin'
+        draft_decision_rule:
+          type: string
+        confidence:
+          type: number
+      required:
+        - task_type
+        - primary_concepts
+        - retrieved_patterns
+        - same_answer_contexts
+        - close_cousins_different_answer
+        - draft_decision_rule
+        - confidence
