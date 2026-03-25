@@ -4,7 +4,7 @@ info:
   version: 1.0.0
   description: API for analyzing NBME-style Step 2 CK questions with local retrieval.
 servers:
-  - url: https://REPLACE-WITH-MY-RENDER-URL
+  - url: https://nbme-action-api.onrender.com
 paths:
   /health:
     get:
